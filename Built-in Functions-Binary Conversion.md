@@ -10,8 +10,11 @@ To write a Python program to convert the number **16** into its **binary represe
 
 ## 🧾 Program
 
-Add Code Here
+a = 16
+print(bin(a))
 
 ## Output
+<img width="1597" height="51" alt="image" src="https://github.com/user-attachments/assets/903509ec-7dcd-4ba5-8e98-a64d30bf4329" />
+
 
 ## Result
