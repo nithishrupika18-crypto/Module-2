@@ -42,7 +42,7 @@ for i in range(rows):
         value = value * (i - k) // (k + 1)
 
     print()
-    ```
+```
 
 
 ## Sample Output
